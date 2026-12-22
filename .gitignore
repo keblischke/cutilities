@@ -1,0 +1,115 @@
+# Build directories
+/build/
+/bin/
+/obj/
+/out/
+/dist/
+/cmake-build-*/
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Dependency files
+*.d
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Static libraries
+*.a
+*.lib
+*.la
+
+# Shared libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+*.elf
+
+# Debug files
+*.pdb
+*.ilk
+*.idb
+*.dSYM/
+*.su
+*.dwo
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+CMakeUserPresets.json
+cmake_install.cmake
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+install_manifest.txt
+compile_commands.json
+Testing/
+_deps/
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+
+# Code coverage
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+/coverage/
+
+# Profiling
+gmon.out
+perf.data
+perf.data.old
+callgrind.out.*
+
+# Core dumps
+core
+core.[0-9]*
+*.dmp
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# JetBrains IDEs
+.idea/
+
+# Editor caches
+.cache/
+.clangd/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
